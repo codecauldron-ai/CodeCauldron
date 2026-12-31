@@ -16,22 +16,17 @@ Chinese: [README.zh-CN.md](README.zh-CN.md)
 - Orb companion: a separate transparent always-on-top window that collapses to a luminous liquid sphere and expands into a liquid-glass card. It exposes project and model context, quick / standard / deep heat, dragging, collapse, hide, and top-bar or tray summon.
 - Request handoff: "Bring in" places the short request into the workbench; "Complete and open" starts generation immediately. `Esc` collapses the Orb, and hiding keeps the WebView alive for instant reopening.
 - Market soft fallback: on GitHub HTTP 504, 429, 403 rate limits, or network timeouts, an existing local index stays usable behind a neutral "GitHub is busy. Continuing with N local entries." notice with a Retry action.
-
-## New in 0.3.1
-
 - Instant skill market: the installer ships an index snapshot with 800 skill repositories in nine categories. Opening the market reads the local snapshot instead of waiting for GitHub. A concurrent background refresh runs after the first paint, manual refreshes are throttled to 45 seconds, and `GITHUB_TOKEN` or `CODECAULDRON_GITHUB_TOKEN` can raise GitHub's limit.
 - Local-first market search: the search box queries the bundled index and local cache immediately, with bilingual intent expansion. For example, `接口` also matches API, endpoint, backend and REST; `代码审查`, `生图` and `小红书` return without a network round trip. The 58 preset entries plus 465 item-level explanations provide 523 detailed Chinese explanations; the remaining 277 entries get capability-based Chinese summaries.
 - Faster, steadier scanning: file reads, redaction, symbol extraction and hashing run on up to 16 parallel workers. On this machine, a real React project with 3,525 files and about 66 MB dropped from about 11.6 seconds to about 1.8 seconds. The database lock is released during filesystem work, so switching projects or opening other pages no longer queues behind a scan.
 - Correct stack detection and rules: tool directories such as `.agents`, `.scratch-ref`, `.worktrees` and `.cache` are skipped. Rules and documentation include only root-level README, AGENTS, CLAUDE and CONTRIBUTING files plus `.cursor/rules/**` and Copilot instructions, so worktree `AGENTS.md` files are no longer presented as project rules. Contexts saved by older versions with a Markdown misdetection are rescanned automatically once.
 - Reliable Magpie selection: the Models view probes local Magpie every 15 seconds and lists all 54 models. The selector is controlled, saves immediately, and shows "Set as the current model". Selecting again updates the existing Magpie provider instead of creating duplicates. The manual "Fetch models" selector also keeps the selected model.
 - Fast recipe selection: press `Ctrl+K` in the workbench to open the selector with search focused. Search names, descriptions, triggers and scenarios; move with Up/Down or Home/End; toggle with Enter; close with Esc. Automatic matches and the default recipe can be turned off for the run, remain in the list with an Off badge for quick restoration, and persist across restarts. Excluded recipes are removed from generation requests and saved history rather than hidden only in the interface.
-
-## New in 0.3.0
-
 - Magpie integration: the Models view auto-detects `http://127.0.0.1:3425/v1`, reads and lists 54 models without an API key, and saves the selected model as the active provider. `/v1/models` and `/v1/chat/completions` were both exercised (HTTP 200).
 - Tech stack detection fixes: the scanner reads root manifests first, no longer mislabels a React + TypeScript project as Markdown because of document folders, picks the majority source language when no manifest exists, and stops `.agents` worktrees from consuming the file budget. Root key files now rank first.
 - Skill market: live GitHub skill index ranked by stars, grouped into nine categories, with Chinese and English explanations, keyword search, open-repository, and one-click import.
-- Automatic recipe matching and recommendations: matching installed recipes now run before the default recipe (an API problem prefer the API recipe). When nothing matches, the app recommends market skills with "This skill looks like it has the prompt you need. You can install it." and binds intent triggers after installation.
+- Automatic recipe matching and recommendations: matching installed recipes now run before the default recipe (an API problem prefers the API recipe). When nothing matches, the app recommends market skills with "This skill looks like it has the prompt you need. You can install it." and binds intent triggers after installation.
+
 ## Install and run
 
 Build from source with the commands in [Build from source](#build-from-source).
