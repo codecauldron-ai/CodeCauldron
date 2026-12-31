@@ -1,7 +1,7 @@
 {
   "name": "code-cauldron",
   "private": true,
-  "version": "0.3.2",
+  "version": "0.0.1",
   "type": "module",
   "description": "CodeCauldron - local-first project-aware prompt completion for AI coding agents",
   "license": "MIT",

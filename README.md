@@ -1,4 +1,4 @@
-# CodeCauldron 0.3.2
+# CodeCauldron 0.0.1
 
 CodeCauldron is a local-first desktop tool for coding prompts. It scans a project read-only, expands a short coding request into a fixed six-section prompt, and delivers it through copy, paste-level injection, an explicitly confirmed local agent command, or MCP.
 
@@ -8,10 +8,10 @@ Chinese: [README.zh-CN.md](README.zh-CN.md)
 
 - Platform: Windows 10/11 x64.
 - UI: the workbench stays light and minimal, with a separate transparent, always-on-top liquid-glass Orb companion; functional labels, state, and operation results remain.
-- Version: 0.3.2.
+- Version: 0.0.1.
 - License: MIT; see [LICENSE](LICENSE).
 
-## New in 0.3.2
+## New in 0.0.1
 
 - Orb companion: a separate transparent always-on-top window that collapses to a luminous liquid sphere and expands into a liquid-glass card. It exposes project and model context, quick / standard / deep heat, dragging, collapse, hide, and top-bar or tray summon.
 - Request handoff: "Bring in" places the short request into the workbench; "Complete and open" starts generation immediately. `Esc` collapses the Orb, and hiding keeps the WebView alive for instant reopening.

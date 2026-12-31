@@ -488,7 +488,7 @@ dependencies = [
 
 [[package]]
 name = "cc-core"
-version = "0.3.2"
+version = "0.0.1"
 dependencies = [
  "chrono",
  "dirs 6.0.0",
@@ -509,7 +509,7 @@ dependencies = [
 
 [[package]]
 name = "cc-mcp"
-version = "0.3.2"
+version = "0.0.1"
 dependencies = [
  "cc-core",
  "serde",
@@ -611,7 +611,7 @@ dependencies = [
 
 [[package]]
 name = "codecauldron"
-version = "0.3.2"
+version = "0.0.1"
 dependencies = [
  "arboard",
  "base64 0.23.1",
