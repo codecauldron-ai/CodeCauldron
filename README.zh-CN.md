@@ -1,8 +1,33 @@
-# CodeCauldron 0.0.1
+<p align="center">
+  <img src="assets/icon-source.png" alt="CodeCauldron 图标" width="112" height="112" />
+</p>
+
+<h1 align="center">CodeCauldron 0.0.1</h1>
+
+<p align="center"><strong>本地优先的项目感知编程提示词补全工具</strong></p>
+
+<p align="center">
+  <img alt="版本 0.0.1" src="https://img.shields.io/badge/version-0.0.1-C98A2E?style=for-the-badge" />
+  <img alt="平台 Windows 10/11 x64" src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-2B2620?style=for-the-badge" />
+  <a href="LICENSE"><img alt="许可证 MIT" src="https://img.shields.io/badge/license-MIT-4B6B52?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <a href="README.md"><img alt="切换到 English" src="https://img.shields.io/badge/LANGUAGE-English-4B5563?style=for-the-badge" /></a>
+  <a href="README.zh-CN.md"><img alt="当前语言：简体中文" src="https://img.shields.io/badge/LANGUAGE-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-C98A2E?style=for-the-badge" /></a>
+</p>
 
 CodeCauldron 是一个本地优先的编程提示词补全桌面工具。它只读扫描当前代码项目，把一句简短需求扩展成固定的六段可执行提示词，再通过复制、粘贴级注入、显式确认的本机 Agent 命令或 MCP 交给编程工具。
 
-English: [README.md](README.md)
+<p align="center"><a href="#安装与运行">快速开始</a> · <a href="#三步链路">工作流程</a> · <a href="#mcp-配置">MCP 配置</a></p>
+
+<p align="center"><img src="assets/readme-workbench.webp" alt="CodeCauldron 工作台演示，使用示例项目数据" width="100%" /></p>
+
+<p align="center">工作台预览：使用应用内置的演示数据。</p>
+
+<p align="center">
+  <img src="assets/readme-workflow.svg" alt="CodeCauldron 工作流：只读项目上下文，六段提示词补全，再通过复制、粘贴级注入、显式确认的 Agent 命令或 MCP 可控交付" width="100%" />
+</p>
 
 ## 当前交付
 

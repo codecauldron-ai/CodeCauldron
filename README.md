@@ -1,8 +1,33 @@
-# CodeCauldron 0.0.1
+<p align="center">
+  <img src="assets/icon-source.png" alt="CodeCauldron logo" width="112" height="112" />
+</p>
+
+<h1 align="center">CodeCauldron 0.0.1</h1>
+
+<p align="center"><strong>Local-first project-aware prompt completion for AI coding agents</strong></p>
+
+<p align="center">
+  <img alt="Version 0.0.1" src="https://img.shields.io/badge/version-0.0.1-C98A2E?style=for-the-badge" />
+  <img alt="Platform Windows 10/11 x64" src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-2B2620?style=for-the-badge" />
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-4B6B52?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <a href="README.md"><img alt="Current language: English" src="https://img.shields.io/badge/LANGUAGE-English-C98A2E?style=for-the-badge" /></a>
+  <a href="README.zh-CN.md"><img alt="Switch to 简体中文" src="https://img.shields.io/badge/LANGUAGE-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-4B5563?style=for-the-badge" /></a>
+</p>
 
 CodeCauldron is a local-first desktop tool for coding prompts. It scans a project read-only, expands a short coding request into a fixed six-section prompt, and delivers it through copy, paste-level injection, an explicitly confirmed local agent command, or MCP.
 
-Chinese: [README.zh-CN.md](README.zh-CN.md)
+<p align="center"><a href="#install-and-run">Get started</a> · <a href="#three-step-workflow">How it works</a> · <a href="#mcp-configuration">MCP setup</a></p>
+
+<p align="center"><img src="assets/readme-workbench.webp" alt="CodeCauldron workbench in demo mode with sample project data" width="100%" /></p>
+
+<p align="center">Workbench preview using the built-in demo.</p>
+
+<p align="center">
+  <img src="assets/readme-workflow.svg" alt="CodeCauldron workflow: read-only project context, six-section prompt completion, and controlled delivery by copy, paste-level injection, explicitly confirmed local agent command, or MCP" width="100%" />
+</p>
 
 ## Current delivery
 
